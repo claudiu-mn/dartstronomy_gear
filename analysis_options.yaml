@@ -1,0 +1,43 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  errors:
+    annotate_overrides: error
+    avoid_catching_errors: error
+    avoid_returning_null_for_void: error
+    body_might_complete_normally_nullable: error
+    collection_methods_unrelated_type: error
+    equal_elements_in_set: error
+    equal_keys_in_map: error
+    exhaustive_cases: error
+    fixme: warning
+    hack: warning
+    hash_and_equals: error
+    inference_failure_on_untyped_parameter: error
+    invalid_use_of_protected_member: error
+    library_private_types_in_public_api: error
+    missing_enum_constant_in_switch: error
+    missing_override_of_must_be_overridden: error
+    must_be_immutable: error
+    must_call_super: error
+    no_wildcard_variable_uses: error
+    null_argument_to_non_null_type: error
+    override_on_non_overriding_member: error
+    sort_pub_dependencies: error
+    strict_raw_type: error
+    todo: ignore
+    unnecessary_non_null_assertion: error
+    unnecessary_overrides: error
+    unreachable_switch_case: error
+    unrelated_type_equality_checks: error
+    use_build_context_synchronously: error
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    - avoid_catching_errors
+    - sort_pub_dependencies
+    - unawaited_futures
